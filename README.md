@@ -3,6 +3,16 @@
 A simple job application tracker that runs entirely in your browser.
 No account, no server, no install. Your data stays on your device.
 
+![NextStep desktop view](screenshots/desktop.png)
+
+## Screenshots
+
+| Add an application | Dark mode | Mobile |
+| --- | --- | --- |
+| ![Add application form](screenshots/add-form.png) | ![Dark mode](screenshots/dark.png) | ![Mobile layout](screenshots/mobile.png) |
+
+The screenshots use the built-in sample data (made-up companies).
+
 ## Features
 
 - **Add, edit and delete** job applications (with an undo after deleting)
@@ -85,6 +95,7 @@ nextstep/
 ├── index.html   # page layout, form and dialogs
 ├── styles.css   # styling, mobile layout and dark mode
 ├── app.js       # app logic: storage, filtering, reminders, CSV export
+├── screenshots/ # images used in this README
 ├── README.md
 └── LICENSE
 ```
